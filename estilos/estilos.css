@@ -1,0 +1,124 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html, body{
+    width: 100%;
+    height: 100%;
+}
+
+body{
+    background-color: black;
+    font-family: Arial, Helvetica, sans-serif;
+    overflow: hidden;
+}
+
+#lienzo{
+    display: block;
+    width: 100%;
+    height: 100%;
+    background: #000000;   /*<===============================*/
+}
+.interfaz{
+    position: fixed;
+    top: 15px;
+    left: 20px;
+    right: 20px;
+    display: flex;
+    justify-content: space-between;
+    color: #00ff00;
+    font-size: 18px;
+    font-weight: bold;
+    text-shadow: 0 0 10px #00ff00;
+    z-index: 20;
+}
+.interfaz-izquierda{
+    display: flex;
+    gap: 40px;
+}
+.interfaz-derecha{
+    text-align: right;
+    display: flex;
+    gap: 40px;
+}
+
+
+.menu{
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background: rgba(0, 0, 0, 0.8);
+    border: 3px solid #00ff00;
+    padding: 50px;
+    text-align: center;
+    z-index: 100;
+    display: none;                      /*<====================================  esconder*/
+    min-width: 400px; 
+    box-shadow: 0 0 50px rgba(0, 255, 0, 1);
+    border-radius: 15px;   
+
+
+}
+
+.menu h1{
+    color: #00ff00;
+    margin-bottom: 30px;
+    font-size: 50px;
+    text-shadow: 0 0 20px #00ff00;
+    font-weight: bold;
+}
+
+.menu p{
+    color: #00ff00;
+    margin: 15px 0;
+    font-size: 16px;
+}
+
+.menu button{
+    background: #00ff00;
+    color: black;
+    border: none;
+    padding: 15px 35px;
+    margin: 20px;
+    font-size: 18px;
+    font-weight: bold;
+    cursor: pointer;
+    border-radius: 5px;
+    transition: all 0.3s;
+}
+
+.menu button:hover{
+    background: #00ff00;
+    box-shadow: 0 0 20px #00ff00;
+    transform: scale(1.05);
+}
+
+.menu.activo{
+    display: block;
+    animation: deslizar 0.3s ease-out;
+}
+
+@keyframes deslizar{
+    from{
+        transform: translate(-50%, -60%);
+        opacity: 0;
+    }
+    to{
+        transform: translate(-50%, -50%);
+        opacity: 1;
+    }
+
+}
+
+.controles {
+    position: fixed;
+    bottom: 20px;
+    left: 20px;
+    color: #00ff00;
+    font-size: 12px;
+    opacity: 0.6;
+    z-index: 20;
+}

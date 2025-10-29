@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nave-spacial</title>
+    <link rel="icon"  type="image/ico" href="/img/Navespacial.ico">
+    <link rel="stylesheet" href="estilos/estilos.css">
+</head>
+<body>
+    <canvas id="lienzo"></canvas>
+    <div class="interfaz">
+        <div class="interfaz-izquierda">
+            <div>PUNTOS: <span id="puntuacion">0</span></div>
+            <div>NIVEL: <span id="nivel">1</span></div>
+        </div>
+        <div class="interfaz-derecha">
+            <div>VIDAS: <span id="vidas">3</span></div>
+            <div>MEJOR <span id="mejorPuntuacion">0</span></div>
+        </div>
+
+
+    </div>
+    <div class="menu" id="menu">
+        <h1>ASTEROID SLAYER</h1>
+        <p id="textoMenu">Presiona JUGAR para comenzar</p>
+        <p style="margin-top: 20px; font-size: 14px;">  ←  → ROTAR | ↑ AVANZAR | ESPACIO DISPARAR </p>
+        <button onclick="iniciarJuego()">JUGAR</button>
+        <button onclick="location.reload()">REINICIAR</button>
+
+    </div>
+
+    <div class="controles">
+        <p>  ←  → ROTAR | ↑ AVANZAR | ESPACIO DISPARAR</p>
+        
+    </div>
+
+
+    <script src="js/script.js"></script>    
+</body>
+</html>
